@@ -1,0 +1,47 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.secret.*
+secrets.json
+credentials.json
+local.settings.json
+*.local.json
+
+# Certificates and private keys
+*.pem
+*.key
+*.pfx
+*.p12
+
+# IDE configuration
+.vscode/
+.vs/
+.idea/
+.devcontainer/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node.js
+node_modules/
+
+# .NET
+bin/
+obj/
+
+# Build outputs and archives
+artifacts/
+dist/
+build/
+*.zip
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
